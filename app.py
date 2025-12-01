@@ -132,7 +132,7 @@ if pilihan_menu == "🎥 Rekomendasi Film":
     )
 
     if selected_movie:
-        if st.button('🔍 Analisis & Rekomendasi', type="primary"):
+        if st.button('🔍 Cari Rekomendasi', type="primary"):
             
             # --- A. FILM UTAMA ---
             info_utama = fetch_movie_details_complete(selected_movie)
